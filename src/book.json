@@ -1,6 +1,77 @@
+{
+  "library_name": "CodeStack Digital Archive",
+  "last_updated": "2026-05-09",
+  "books": [
+    {
+      "isbn": "978-0132350884",
+      "title": "Clean Code: A Handbook of Agile Software Craftsmanship",
+      "author": "Robert C. Martin",
+      "publisher": "Prentice Hall",
+      "published_year": 2008,
+      "categories": ["Software Engineering", "Best Practices"],
+      "inventory": {
+        "total_copies": 10,
+        "available_copies": 4,
+        "location_shelf": "Digital-A1",
+        "is_reservable": true
+      }
+    },
+    {
+      "isbn": "978-0201633610",
+      "title": "Design Patterns: Elements of Reusable Object-Oriented Software",
+      "author": "Erich Gamma, Richard Helm, Ralph Johnson, John Vlissides",
+      "publisher": "Addison-Wesley",
+      "published_year": 1994,
+      "categories": ["Software Design", "Architecture"],
+      "inventory": {
+        "total_copies": 5,
+        "available_copies": 0,
+        "location_shelf": "Digital-B2",
+        "is_reservable": true
+      }
+    },
+    {
+      "isbn": "978-1491950296",
+      "title": "Building Microservices",
+      "author": "Sam Newman",
+      "publisher": "O'Reilly Media",
+      "published_year": 2021,
+      "categories": ["Backend", "Cloud Computing"],
+      "inventory": {
+        "total_copies": 15,
+        "available_copies": 12,
+        "location_shelf": "Cloud-C4",
+        "is_reservable": true
+      }
+    },
+    {
+      "isbn": "978-1617294549",
+      "title": "Grokking Algorithms",
+      "author": "Aditya Bhargava",
+      "publisher": "Manning Publications",
+      "published_year": 2016,
+      "categories": ["Computer Science", "Algorithms"],
+      "inventory": {
+        "total_copies": 8,
+        "available_copies": 7,
+        "location_shelf": "CS-Intro-01",
+        "is_reservable": true
+      }
+    },
+    {
+      "isbn": "978-1119363392",
+      "title": "Effective TypeScript",
+      "author": "Dan Vanderkam",
+      "publisher": "O'Reilly Media",
+      "published_year": 2019,
+      "categories": ["Web Development", "TypeScript"],
+      "inventory": {
+        "total_copies": 20,
+        "available_copies": 20,
+        "location_shelf": "Web-D1",
+        "is_reservable": false
+      }
+    }
+  ]
+}
 
-
-[
-
-
-]

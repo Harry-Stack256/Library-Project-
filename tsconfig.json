@@ -6,5 +6,9 @@
     "target": "ES6",
     "strict": true,
     "module": "ESNext"
-  }
+  },
+  "exclude": [
+    "vite.config.ts",
+    "node_modules"
+  ]
 }

@@ -1,4 +1,12 @@
 {
+  "name": "library-project",
+  "version": "1.0.0",
+  "description": "A library project with Vite and Tailwind CSS",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
   "dependencies": {
     "@editorjs/editorjs": "^2.31.6",
     "@editorjs/header": "^2.8.8",
@@ -8,5 +16,9 @@
     "@tiptap/pm": "^3.22.5",
     "@tiptap/starter-kit": "^3.22.5",
     "tailwindcss": "^4.2.4"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0",
+    "typescript": "^5.0.0"
   }
 }
