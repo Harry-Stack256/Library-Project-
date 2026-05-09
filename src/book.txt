@@ -1,0 +1,11 @@
+This is file where I will be planning how I will structure my book 
+json.
+Original title
+    Python Crash Course: A Hands-On, Project-Based Introduction to Programming
+
+Format
+Published
+ISBN
+ASIN
+Language
+    
