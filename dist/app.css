@@ -1,1 +1,92 @@
-@import "tailwindcss";
+:root {
+    --bg-dark: #0f172a;
+    --bg-card: #1e293b;
+    --accent: #38bdf8;
+    --text-main: #f1f5f9;
+}
+
+/* Resetting the 'Block' behavior */
+.main-header {
+    width: 100%;
+    background-color: var(--bg-dark);
+    border-bottom: 1px solid #1e293b;
+}
+
+.nav-container {
+    height: 60px; /* Force a 'Skinny' height */
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+/* BRANDING SECTION */
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* The 'Lego' Container: Fixed size, no exceptions */
+.logo-box {
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* This replaces your SVG - A clean, coded icon */
+.logo-placeholder {
+    width: 100%;
+    height: 100%;
+    background-color: var(--accent);
+    color: var(--bg-dark);
+    font-weight: 900;
+    font-size: 14px;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.brand-text h1 {
+    font-size: 1rem;
+    font-weight: 700;
+    margin: 0;
+    line-height: 1;
+}
+
+.brand-text span {
+    font-size: 10px;
+    color: var(--accent);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* BUTTON SECTION */
+.auth-buttons {
+    display: flex;
+    gap: 12px;
+}
+
+.btn-ghost {
+    background: none;
+    border: none;
+    color: var(--text-main);
+    font-size: 0.85rem;
+    cursor: pointer;
+}
+
+.btn-primary {
+    background-color: var(--accent);
+    color: var(--bg-dark);
+    border: none;
+    padding: 6px 16px;
+    border-radius: 4px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+}

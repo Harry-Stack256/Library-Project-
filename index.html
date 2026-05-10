@@ -6,17 +6,28 @@
         <title>Library Project</title>
         <link rel="stylesheet" href="dist/app.css">
     </head>
-
     <body>
-        <header>
-            <div class="mx-auto flex max-w-sm items-center gap-x-4 rounded-xl bg-white p-6 shadow-lg outline outline-black/5 dark:bg-slate-800 dark:shadow-none dark:-outline-offset-1 dark:outline-white/10">
-                <img class="size-12 shrink-0" src="img/code-block-svgrepo-com (1).svg" alt="ChitChat Logo" />
-                <div>
+    <header class="main-header">
+    <nav class="nav-container">
+        <!-- Left: Branding -->
+        <div class="brand">
+            <!-- Replacing the SVG with a CSS-styled box -->
+            <div class="logo-box">
+                <div class="logo-placeholder">CS</div>
             </div>
-        </header>
+            <div class="brand-text">
+                <h1>CodeStack</h1>
+                <span>Digital Archive</span>
+            </div>
+        </div>
 
+        <!-- Right: Auth -->
+        <div class="auth-buttons">
+            <button class="btn-ghost">Sign In</button>
+            <button class="btn-primary">Join Now</button>
+        </div>
+    </nav>
+</header>
         <script src="dist/app.js"></script>
     </body>
-</html>
-
 </html>
